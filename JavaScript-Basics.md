@@ -7,5 +7,9 @@ Variables are data structures that store values. They are initialized as such: `
     `var object1 = {variables/properties/fields: methods/functions};`  
 ### Strict Mode  
 Although certain syntactical elements aren't required for JS code to be executed, being explicit allows for optimization. To ensure that errors are thrown when you aren't being explicit, add the line `"use strict";` to the top of your script. Examples of being explicit include ending lines with `;` and using the `var` keyword when defining variables. Be aware that if strict mode is enabled, third-party libraries must adhere to its criteria to avoid errors. 
+### Dynamic Typing
+JS is case sensitive; `var1 != Var1`. `var` is only needed when creating new variables, not when reassigning variables. In reassigning variables, variables may change their types, since JS uses dynamic typing. Despite this freedom, it's generally good practice to maintain the same type when reassigning variables. 
+### Hoisting
+Variables can be declared after assigning a value to them, since in JS execution, the browser/JS engine will first assign all the declarations to `undefined`. Then, these declarations are reassigned according to the script. However, a variable's initialization/assigning must occur prior to its usage. 
 
 
