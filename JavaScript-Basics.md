@@ -13,9 +13,16 @@ JS is case sensitive; `var1 != Var1`. `var` is only needed when creating new var
 Variables can be declared after assigning a value to them, since in JS execution, the browser/JS engine will first assign all the declarations to `undefined`. Then, these declarations are reassigned according to the script. However, a variable's initialization/assigning must occur prior to its usage. 
 ### Functions  
 Functions are blocks of code that can be called multiple times. JS function format:  
-   `function gc_content() {line; line; line;};`  
+   `function gc_content(argument2, argument2) {line; line; line;};`  
+Functions may also be assigned to variables:  
+   `var fxname2 = gc_content; fxname2(argument2, argument2);`
 ### Control Structures
 Control structures can be used to control the flow of code execution. JS if statement format:
-    `if (condition) {};`, where condition must be true/false  
+    `if (condition) {line; line; line;} else if (condition2) {} else {};`, where condition must be true/false  
+This form actually checks if `condition` has a value. If so, it is interpreted as true. E.g. if `condition = false`, false is something not being something/being nothing, so the statement is interpreted as not true. So this form is essentially, true/not true. For actual true/false form:
+   `if (condition == true) {line; line; line;} else if (condition2 == true) {} else {};`  
+This form ensures an assessment of true/false. The opposite of existing is non-existing; the opposite of true is false.  
+
+
 
 
