@@ -21,7 +21,16 @@ Control structures can be used to control the flow of code execution. JS if stat
     `if (condition) {line; line; line;} else if (condition2) {} else {};`, where condition must be true/false  
 This form actually checks if `condition` has a value. If so, it is interpreted as true. E.g. if `condition = false`, false is something not being something/being nothing, so the statement is interpreted as not true. So this form is essentially, true/not true. For actual true/false form:  
    `if (condition == true) {line; line; line;} else if (condition2 == true) {} else {};`  
-This form ensures an assessment of true/false. The opposite of existing is non-existing; the opposite of true is false. The former form is useful for evaluating if something is null, since `false != null`. 
+This form ensures an assessment of true/false. The opposite of existing is non-existing; the opposite of true is false. The former form is useful for evaluating if something is null, since `false != null`.  
+JS switch statement format:  
+   `switch (variable) {
+       case 3:
+          console.log('is three');
+          break;
+       default:
+          console.log('default');
+          break;
+}`
 
 
 
