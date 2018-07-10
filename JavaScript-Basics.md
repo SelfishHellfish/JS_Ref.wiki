@@ -11,5 +11,11 @@ Although certain syntactical elements aren't required for JS code to be executed
 JS is case sensitive; `var1 != Var1`. `var` is only needed when creating new variables, not when reassigning variables. In reassigning variables, variables may change their types, since JS uses dynamic typing. Despite this freedom, it's generally good practice to maintain the same type when reassigning variables. 
 ### Hoisting
 Variables can be declared after assigning a value to them, since in JS execution, the browser/JS engine will first assign all the declarations to `undefined`. Then, these declarations are reassigned according to the script. However, a variable's initialization/assigning must occur prior to its usage. 
+### Functions  
+Functions are blocks of code that can be called multiple times. JS function format:  
+   `function gc_content() {line; line; line;};`  
+### Control Structures
+Control structures can be used to control the flow of code execution. JS if statement format:
+    `if (condition) {};`, where condition must be true/false  
 
 
