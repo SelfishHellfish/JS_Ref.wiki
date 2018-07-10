@@ -17,9 +17,9 @@ Functions are blocks of code that can be called multiple times. JS function form
 Functions may also be assigned to variables:  
    `var fxname2 = gc_content; fxname2(argument2, argument2);`
 ### Control Structures
-Control structures can be used to control the flow of code execution. JS if statement format:
+Control structures can be used to control the flow of code execution. JS if statement format:  
     `if (condition) {line; line; line;} else if (condition2) {} else {};`, where condition must be true/false  
-This form actually checks if `condition` has a value. If so, it is interpreted as true. E.g. if `condition = false`, false is something not being something/being nothing, so the statement is interpreted as not true. So this form is essentially, true/not true. For actual true/false form:
+This form actually checks if `condition` has a value. If so, it is interpreted as true. E.g. if `condition = false`, false is something not being something/being nothing, so the statement is interpreted as not true. So this form is essentially, true/not true. For actual true/false form:  
    `if (condition == true) {line; line; line;} else if (condition2 == true) {} else {};`  
 This form ensures an assessment of true/false. The opposite of existing is non-existing; the opposite of true is false.  
 
