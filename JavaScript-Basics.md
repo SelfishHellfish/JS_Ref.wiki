@@ -32,7 +32,7 @@ JS switch statement format:
           break;
 }`  
 JS for loop format:  
-   `for (var i = 0; i < 5; i++) {};  
+   `for (var i = 0; i < 5; i++) {};`  
 For nested loops, `continue;` and `break;` only affect the immediate loop in which they are written, not any other wrapping/parent loops.  
 
 
