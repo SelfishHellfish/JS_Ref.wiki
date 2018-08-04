@@ -35,7 +35,7 @@ for (var i = 0; i < x.length; i++){
     console.log(i+' is true');
   }
 };` no output  
-This form assesses whether the condition is true. The e.g.1 is useful for evaluating if something is null, since `false != null`.  
+This form assesses whether the condition is true. e.g.1 is useful for evaluating if something is null, since `false != null`.  
 JS switch statement format:  
    `switch (variable) {
        case 3:
