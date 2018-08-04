@@ -26,7 +26,7 @@ for (var i = 0; i < x.length; i++){
   if (x[i]){
     console.log(i+' has a value');
   }
-};`  
+};` output: '5 is a number'  
 This form assesses whether the condition has a value. If so, it is interpreted as true. i.e. if the condition is one of `[null,NaN,false,0,undefined]`, it does not have a value and the statement is interpreted as false.  
 e.g.2  
 `x=[null,NaN,false,0,undefined,5];
@@ -34,7 +34,7 @@ for (var i = 0; i < x.length; i++){
   if (x[i]==true){
     console.log(i+' is true');
   }
-};`  
+};` no output  
 This form assesses whether the condition is true. The e.g.1 is useful for evaluating if something is null, since `false != null`.  
 JS switch statement format:  
    `switch (variable) {
