@@ -27,7 +27,7 @@ for (var i = 0; i < x.length; i++){
     console.log(i+' has a value');
   }
 };` output: '5 is a number'  
-This form assesses whether the condition has a value. If so, it is interpreted as true. i.e. if the condition is one of `[null,NaN,false,0,undefined]`, it does not have a value and the statement is interpreted as false.  
+This form assesses whether the condition has a value. If so, it is interpreted as true. i.e. if the condition is one of `[null,NaN,false,0,undefined]`, it does not have a value and the statement is interpreted as false. If `x=5` and the condition is `x>3`, then the value of this condition is 1, which is equal to true.  
 e.g.2  
 `x=[null,NaN,false,0,undefined,5];
 for (var i = 0; i < x.length; i++){
