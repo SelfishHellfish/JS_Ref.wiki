@@ -26,8 +26,8 @@ for (var i = 0; i < x.length; i++){
   if (x[i]){
     console.log(i+' has a value');
   }
-};` output: '5 is a number'  
-This form assesses whether the condition has a value. If so, it is interpreted as true. i.e. if the condition is one of `[null,NaN,false,0,undefined]`, it does not have a value and the statement is interpreted as false. If `x=5` and the condition is `x>3`, then the value of this condition is 1, which is equal to true.  
+};` output: '5 has a value'  
+This form assesses whether the condition has a value. If so, it is interpreted as true. i.e. if the condition is one of `[null,NaN,false,0,undefined]`, it does not have a value and the statement is interpreted as false. If `x=5` and the condition is `x>3`, then the condition is true and is interpreted to have a value of 1, thus proceeding.    
 e.g.2  
 `x=[null,NaN,false,0,undefined,5];
 for (var i = 0; i < x.length; i++){
@@ -35,7 +35,7 @@ for (var i = 0; i < x.length; i++){
     console.log(i+' is true');
   }
 };` no output  
-This form assesses whether the condition is true. e.g.1 is useful for evaluating if something is null, since `false != null`.  
+If `x=5` and the condition is `x>3`, then the condition is true and the contained code is executed.
 JS switch statement format:  
    `switch (variable) {
        case 3:
@@ -48,7 +48,18 @@ JS switch statement format:
 JS for loop format:  
    `for (var i = 0; i < 5; i++) {};`  
 For nested loops, `continue;` and `break;` only affect the immediate loop in which they are written, not any other wrapping/parent loops.  
-
-
+JS while loop format:
+   `while (condition) {code};`  
+or  
+    `do {code} while (condition);  
+the latter will execute the conditional code ONCE if the condition is false  
+### Operators  
+In multiplication/division of floating numbers, JS has a bug that will incorrectly show a greater number of decimal places than is correct. Specify an answer's number of decimal place, like so:
+   `(a*b).toFixed(2)`  
+In comparing values, `===` and `!==` evaluate the equality of values *and* of type. Important rules included `NaN != NaN`, `null` cannot be compared to anything except `undefined`, in which case they are equal, and `undefined` compared to anything is always false, except when compared to `null`. Combine conditionals with `&&` for 'and' and `||` for 'or'. If `var test = true`, `!test = false`.  
+The conditional (ternary) operator is a shortcut for the if statement:  
+`console.log(a == b ? 'true' : 'false');`   
+A list of JS operator precedence may be consulted on the MDN.  
+For a more concise summary, view the [basics cheat sheet](https://github.com/SelfishHellfish/JS_Ref/blob/master/basics-cheat-sheet.pdf)
 
 
