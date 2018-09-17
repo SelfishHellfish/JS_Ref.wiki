@@ -14,7 +14,7 @@ filter; extract certain values from an array based on some condition(s); expects
 map; manipulate values in array e.g. with math; expects anonymous function as argument  
 _map and filter create new arrays_  
 reverse; flips the order of the elements in an array; manipulates current array rather than creating a new one  
-concat; combine two arrays
+concat; combine two arrays  
 join; generate string from array; argument specifies separator/delimiter  
 reduce; generates a single value, using all of the elements in an array; takes anonymous function as argument:  
 `array.reduce(function(accumulator, currentValue) {return accumulator + currentValue;});`  
