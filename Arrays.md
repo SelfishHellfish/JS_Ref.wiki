@@ -12,7 +12,7 @@ slice; copy a portion of an array; arg1 = start index; arg2 = end index (non-inc
 filter; extract certain values from an array based on some condition(s); expects anonymous function as argument:
 `array.filter(function(value) {return value > 3;});`  
 map; manipulate values in array e.g. with math; expects anonymous function as argument  
-_map and filter create new arrays  _
+_map and filter create new arrays_
 reverse; flips the order of the elements in an array; manipulates current array rather than creating a new one  
 concat; combine two arrays
 join; generate string from array; argument specifies separator/delimiter  
