@@ -21,7 +21,7 @@ Can be used to create objects. Useful when creating objects with multiple defaul
 To specify the scope of `this`, use `bind`, `call`, or `apply`. `bind` binds value for future calling:  
 `obj.obfn.bind(person, 'hello')();`, whereas `call` and `apply` call the function instantly:  
 `obj.obfn.call(person, 'hello');` and `obj.obfn.apply(person, ['hello'])`  
-### defineProperty
+### .defineProperty
 the value in using `defineProperty` vs `objectname.method='property'` is that it allows for property configuration. by default, creating properties with `defineProperty` results in them being read-only; to make them writable, include the writable field. the general form:  
 `Object.defineProperty(objectname, 'method/keyname', {value: '', writable: true/false});`  
 getters and setters may be used to configure what calling a property will return and what defining it will do e.g.:  
