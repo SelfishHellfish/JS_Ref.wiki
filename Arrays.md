@@ -1,6 +1,8 @@
 ### Useful Methods
+`set array = [1,2,3,4,5];`. `set` is a preferred convention to `var`   
 forEach; run through an array and manipulate elements; expects anonymous function as argument:  
-`array.forEach(function(element) {console.log(element+3)})` 
+`array.forEach(function(element) {console.log(element+3)})`  
+ES6 shorthand `array.forEach(el => console.log(el))`  
 push; append element/value to array:  
 `array.push(4)`  
 pop; remove last element in array; last element is returned  
