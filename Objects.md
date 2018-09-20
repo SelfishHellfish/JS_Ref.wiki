@@ -21,3 +21,17 @@ Can be used to create objects. Useful when creating objects with multiple defaul
 To specify the scope of `this`, use `bind`, `call`, or `apply`. `bind` binds value for future calling:  
 `obj.obfn.bind(person, 'hello')();`, whereas `call` and `apply` call the function instantly:  
 `obj.obfn.call(person, 'hello');` and `obj.obfn.apply(person, ['hello'])`  
+### defineProperty
+the value in using `defineProperty` vs `objectname.method='property'` is that it allows for property configuration. by default, creating properties with `defineProperty` results in them being read-only; to make them writable, include the writable field. the general form:  
+`Object.defineProperty(objectname, 'method/keyname', {value: '', writable: true/false});`  
+getters and setters may be used to configure what calling a property will return and what defining it will do e.g.:  
+`Object.defineProperty(account, 'name', {get: function() {return this._name;}, set: function(name) {if (name=='Max') {this._name=name;}});`  
+this allows for controlling/filtering the setting of properties  
+### Default methods and properties  
+to delete a property:  
+`delete objectname.fieldname;`  
+check if field is in object:  
+`console.log('fieldname' in objectname);`  
+loop through an object:  
+`for (var field in objectname) {console.log(objectname[field]}`  
+[objects cheat sheet[](https://github.com/SelfishHellfish/JS_Ref/blob/master/objects-cheat-sheet.pdf)
