@@ -1,4 +1,4 @@
-## built-in methods and functions that work on the window object/global scope  
+## built-in methods and functions that work on the window object/global scope/object.prototype()  
 ### timers and intervals
 `var interval = setInterval(function() {console.log('test');}, 500);`  
 `setTimeout(function() {clearInterval(interval);}, 4000)`  
