@@ -2,11 +2,11 @@ Welcome to the JS_Ref wiki!
 
 ## Table of Contents
 
-[Language Basics](https://github.com/SelfishHellfish/JS_Ref/wiki/Language-Basics)
-[Types and Scope](https://github.com/SelfishHellfish/JS_Ref/wiki/Types-and-Scope)
-[Arrays](https://github.com/SelfishHellfish/JS_Ref/wiki/Arrays)
-[Objects](https://github.com/SelfishHellfish/JS_Ref/wiki/Objects)
-[Errors & Debugging](https://github.com/SelfishHellfish/JS_Ref/wiki/Errors-&-Debugging)
-[Functions](https://github.com/SelfishHellfish/JS_Ref/wiki/Functions)
-[Built-in Objects & Functions](https://github.com/SelfishHellfish/JS_Ref/wiki/Built-in-Objects-&-Functions)
+* [Language Basics](https://github.com/SelfishHellfish/JS_Ref/wiki/Language-Basics)  
+* [Types and Scope](https://github.com/SelfishHellfish/JS_Ref/wiki/Types-and-Scope)  
+* [Arrays](https://github.com/SelfishHellfish/JS_Ref/wiki/Arrays)  
+* [Objects](https://github.com/SelfishHellfish/JS_Ref/wiki/Objects)  
+* [Errors & Debugging](https://github.com/SelfishHellfish/JS_Ref/wiki/Errors-&-Debugging)  
+* [Functions](https://github.com/SelfishHellfish/JS_Ref/wiki/Functions)  
+* [Built-in Objects & Functions](https://github.com/SelfishHellfish/JS_Ref/wiki/Built-in-Objects-&-Functions)  
 
