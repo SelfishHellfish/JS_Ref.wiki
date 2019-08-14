@@ -52,7 +52,7 @@ JS while loop format:
    `while (condition) {code};`  
 or  
     `do {code} while (condition);  
-the latter will execute the conditional code ONCE if the condition is false  
+the latter will stop executing the conditional code ONCE the condition is false  
 ### Operators  
 In multiplication/division of floating numbers, JS has a bug that will incorrectly show a greater number of decimal places than is correct. Specify an answer's number of decimal place, like so:
    `(a*b).toFixed(2)`  
