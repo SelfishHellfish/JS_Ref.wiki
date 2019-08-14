@@ -34,4 +34,4 @@ check if field is in object:
 `console.log('fieldname' in objectname);`  
 loop through an object:  
 `for (var field in objectname) {console.log(objectname[field]}`  
-[objects cheat sheet[](https://github.com/SelfishHellfish/JS_Ref/blob/master/objects-cheat-sheet.pdf)
+[objects cheat sheet[(https://github.com/SelfishHellfish/JS_Ref/blob/master/objects-cheat-sheet.pdf)]
