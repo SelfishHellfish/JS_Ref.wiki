@@ -10,7 +10,7 @@ shift; remove first element in array; first element is returned
 unshift; prepend element to list  
 indexOf; returns index given an element value  
 splice; cut out portion of array; arg1 = start index; arg2 = number of elements  
-slice; copy a portion of an array; arg1 = start index; arg2 = end index (non-inclusive)
+slice; copy a portion of an array; arg1 = start index; arg2 = end index (non-inclusive)  
 filter; extract certain values from an array based on some condition(s); expects anonymous function as argument:
 `array.filter(function(value) {return value > 3;});`  
 map; manipulate values in array e.g. with math; expects anonymous function as argument  
