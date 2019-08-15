@@ -12,4 +12,8 @@ each html element is transformed into an object with its own properties, e.g. th
 `console.log(document.body.children[0].textContent)`  
 element object properties can also be changed during execution, e.g. first element in first element in body    
 `console.log(document.body.children[0].children[0].style.backgroundColor = 'red';`  
+### traversing the DOM  
+there are more effective ways of traversing the DOM than by specifying children. more manual methods, however, include:  
+firstElementChild, lastElementChild, nextElementSibling, parentElement  
+#### a better way  
 
