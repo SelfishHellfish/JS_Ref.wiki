@@ -16,4 +16,9 @@ element object properties can also be changed during execution, e.g. first eleme
 there are more effective ways of traversing the DOM than by specifying children. more manual methods, however, include:  
 firstElementChild, lastElementChild, nextElementSibling, parentElement  
 #### a better way  
-
+`console.log(document.getElementsByTagName('li'));` returns an array of li elements  
+getElementsByClassName, getElementById, getElementByName etc.  
+#### the best way  
+using query selectors i.e. css selectors/the way you refer to elements in css  
+`console.log(document.querySelector('h1'));` filter html by element, #id, .class [etc.](https://www.w3schools.com/cssref/css_selectors.asp) using css formatting  
+`console.log(document.querySelectorAll('.test'));` to get list of all elements of the class 'test'  
