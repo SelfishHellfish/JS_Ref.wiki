@@ -22,5 +22,10 @@ getElementsByClassName, getElementById, getElementByName etc.
 using query selectors i.e. css selectors/the way you refer to elements in css  
 `console.log(document.querySelector('h1'));` filter html by element, #id, .class [etc.](https://www.w3schools.com/cssref/css_selectors.asp) using css formatting  
 `console.log(document.querySelectorAll('.test'));` to get list of all elements of the class 'test'  
-#### create and delete elements  
-
+### create, insert, and delete elements  
+set new element to variable:  
+`var p = document.createElement('P');`  
+characterize it with:  
+`p.textContent = 'a new paragraph!';` etc.  
+identify and set to var `x` the element where insertion should occur, using query selectors. can then use:  
+`x.appendChild(p)` and `x.insertBefore(p, y)`, where y == is the element being prepended  
