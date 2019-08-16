@@ -28,4 +28,10 @@ set new element to variable:
 characterize it with:  
 `p.textContent = 'a new paragraph!';` etc.  
 identify and set to var `x` the element where insertion should occur, using query selectors. can then use:  
-`x.appendChild(p)` and `x.insertBefore(p, y)`, where y == is the element being prepended  
+`x.appendChild(p)` and `x.insertBefore(p, y)`, where `y` is the element being prepended  
+delete the paragraph using:  
+`p.parentElement.removeChild(p);` - cross-browser support  
+better way for newer browsers:  
+`p.remove()` - use with caution, may not be supported on older browsers  
+the DOM consists of nodes, which consist of elements and other things, so `parentNode` can be used instead of `parentElement`, when working with html elements  
+
