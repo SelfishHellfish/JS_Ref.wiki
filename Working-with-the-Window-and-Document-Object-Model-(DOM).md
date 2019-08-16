@@ -33,5 +33,8 @@ delete the paragraph using:
 `p.parentElement.removeChild(p);` - cross-browser support  
 better way for newer browsers:  
 `p.remove()` - use with caution, may not be supported on older browsers  
-the DOM consists of nodes, which consist of elements and other things, so `parentNode` can be used instead of `parentElement`, when working with html elements  
-
+trivia: the DOM consists of nodes, which consist of elements and other things, so `parentNode` can be used instead of `parentElement`, when working with html elements  
+### dialogs  
+`alert('this is an alert');`, `var answer = confirm('are you sure');`, `var answer - prompt('please enter your name: ');`  
+better to use modals as they can be styled using css  
+[cheat sheet]()
