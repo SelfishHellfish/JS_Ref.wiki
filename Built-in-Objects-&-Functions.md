@@ -18,4 +18,4 @@ to get the number of ms since Jan. 1, 1970, do `Date.parse('2016/05/23')`
 `Date.getDay` for day of week, `Date.getDate` for day of month  
 ### regular expressions
 `pattern.exec(string)`/`string.match(pattern)` to search expression or `pattern.test(string)` to evaluate if expression exists, where `pattern = /abc/;`  
-(cheat sheet)[https://github.com/SelfishHellfish/JS_Ref/blob/master/built-in-objects-and-methods-cheat-sheet.pdf]
+[cheat sheet](https://github.com/SelfishHellfish/JS_Ref/blob/master/built-in-objects-and-methods-cheat-sheet.pdf)
