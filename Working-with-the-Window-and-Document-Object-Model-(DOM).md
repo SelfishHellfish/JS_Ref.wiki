@@ -37,4 +37,4 @@ trivia: the DOM consists of nodes, which consist of elements and other things, s
 ### dialogs  
 `alert('this is an alert');`, `var answer = confirm('are you sure');`, `var answer - prompt('please enter your name: ');`  
 better to use modals as they can be styled using css  
-[cheat sheet]()
+[cheat sheet](https://github.com/SelfishHellfish/JS_Ref/blob/master/dom-cheat-sheet.pdf)
