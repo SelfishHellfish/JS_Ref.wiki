@@ -10,5 +10,6 @@ Welcome to the JS_Ref wiki!
 * [Functions](https://github.com/SelfishHellfish/JS_Ref/wiki/Functions)  
 * [Built-in Objects & Functions](https://github.com/SelfishHellfish/JS_Ref/wiki/Built-in-Objects-&-Functions)  
 * [Working with the Window and Document Object
-Model (DOM)](https://github.com/SelfishHellfish/JS_Ref/wiki/Working-with-the-Window-and-Document-Object-Model-(DOM))
+Model (DOM)](https://github.com/SelfishHellfish/JS_Ref/wiki/Working-with-the-Window-and-Document-Object-Model-(DOM))  
+* [Events](https://github.com/SelfishHellfish/JS_Ref/wiki/Events)  
 
