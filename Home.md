@@ -12,4 +12,5 @@ Welcome to the JS_Ref wiki!
 * [Working with the Window and Document Object
 Model (DOM)](https://github.com/SelfishHellfish/JS_Ref/wiki/Working-with-the-Window-and-Document-Object-Model-(DOM))  
 * [Events](https://github.com/SelfishHellfish/JS_Ref/wiki/Events)  
+* [JS and http requests](https://github.com/SelfishHellfish/JS_Ref/wiki/JS-and-http-requests)  
 
