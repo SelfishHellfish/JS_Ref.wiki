@@ -8,6 +8,8 @@ useful for updating content on a webpage, e.g. via user refresh or with an autom
 `http.send();`  
 #### post request  
 `var method = 'POST';`  
-`var data = 'title=some%20title';`
+`var data = 'title=some%20title';`  
 `http.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');`  
 `http.send(data);`  
+[more](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest)  
+[details](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest)  
